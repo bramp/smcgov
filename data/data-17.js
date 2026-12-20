@@ -1,0 +1,4443 @@
+locationCallback({
+  "PR0000216": {
+    "Id": "PR0000216",
+    "Name": "SAKAE",
+    "Address": "243 CALIFORNIA DR",
+    "City": "BURLINGAME",
+    "Zip": "94010",
+    "Lat": 37.579274,
+    "Long": -122.344562,
+    "LastDate": "2017-03-28",
+    "LastResult": 1,
+    "LastViolations": 6,
+    "Inspections": [
+      {
+        "Date": "2017-03-28",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "10. Proper cooking time and temperature",
+            "Degree": 1,
+            "Status": 3
+          },
+          {
+            "Description": "19. Consumer advisory provided",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "30. Food storage; food storage containers identified",
+            "Status": 3
+          },
+          {
+            "Description": "42. Garbage/refuse properly disposed; facilities maintained",
+            "Status": 3
+          },
+          {
+            "Description": "47. Signs posted; last inspection report available",
+            "Status": 3
+          },
+          {
+            "Description": "48. Permit available",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2016-02-24",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "REPORT REVIEW"
+      },
+      {
+        "Date": "2016-02-24",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "04. Proper eating, tasting, drinking or tobacco use",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "07. Proper hot and cold holding temperatures",
+            "Degree": 1,
+            "Status": 3
+          },
+          {
+            "Description": "27. Food separated and protected",
+            "Status": 3
+          },
+          {
+            "Description": "35. Equipment/utensils-approved; installed; clean; good repair; capacity (prep sinks, refrigerators)",
+            "Status": 3
+          },
+          {
+            "Description": "36. Equipment, utensils and linens: storage and use (CO2 tanks)",
+            "Status": 3
+          },
+          {
+            "Description": "38. Adequate ventilation and lighting; designated areas, use",
+            "Status": 3
+          },
+          {
+            "Description": "40. Wiping cloths; properly used and stored",
+            "Status": 3
+          },
+          {
+            "Description": "48. Permit available",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2015-05-11",
+        "Result": 0,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "01b. Food safety certification and food handler cards: valid available for review",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "27. Food separated and protected",
+            "Status": 2
+          },
+          {
+            "Description": "35. Equipment/utensils-approved; installed; clean; good repair; capacity (prep sinks refrigerators)",
+            "Status": 3
+          },
+          {
+            "Description": "45. Floors walls and ceiling: built maintained and clean",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2014-04-14",
+        "Result": 0,
+        "Reason": 5
+      },
+      {
+        "Date": "2014-03-19",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "CAMPY FACILITY ASSESSMENT",
+        "Violations": [
+          {
+            "Description": "Food contact surfaces: clean and sanitized",
+            "Degree": 1,
+            "Status": 3
+          },
+          {
+            "Description": "Food separated and protected",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2014-03-14",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "SURVEY/FIELD STUDY",
+        "Violations": [
+          {
+            "Description": "Adequate handwashing facilities supplied \u0026 accessi",
+            "Degree": 1,
+            "Status": 2
+          },
+          {
+            "Description": "Food contact surfaces: clean and sanitized",
+            "Degree": 1,
+            "Status": 2
+          },
+          {
+            "Description": "Wiping cloths: properly used and stored",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2013-10-24",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "IN-SERVICE TRAINING-TRAINER"
+      },
+      {
+        "Date": "2013-10-23",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "CONSULTATION"
+      },
+      {
+        "Date": "2013-10-15",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "CAMPY FACILITY ASSESSMENT",
+        "Violations": [
+          {
+            "Description": "Food separated and protected",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2013-10-11",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "SURVEY/FIELD STUDY",
+        "Violations": [
+          {
+            "Description": "Equipment/Utensils - approved; installed; clean; g",
+            "Status": 3
+          },
+          {
+            "Description": "Wiping cloths: properly used and stored",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2013-01-22",
+        "Result": 1,
+        "Score": 70,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "Adequate handwashing facilities supplied \u0026 accessi",
+            "Degree": 1,
+            "Status": 3
+          },
+          {
+            "Description": "Compliance with shell stock tags, condition, displ",
+            "Status": 3
+          },
+          {
+            "Description": "Food contact surfaces: clean and sanitized",
+            "Degree": 1,
+            "Status": 3
+          },
+          {
+            "Description": "Food storage; food storage containers identified",
+            "Status": 3
+          },
+          {
+            "Description": "Wiping cloths: properly used and stored",
+            "Status": 3
+          }
+        ]
+      }
+    ]
+  },
+  "PR0000586": {
+    "Id": "PR0000586",
+    "Name": "SUPER DISCOUNT FOOD \u0026 LIQUOR",
+    "Address": "850 BREWSTER AVE",
+    "City": "REDWOOD CITY",
+    "Zip": "94063",
+    "Lat": 37.488177,
+    "Long": -122.234709,
+    "LastDate": "2017-08-22",
+    "LastResult": 1,
+    "LastViolations": 3,
+    "Inspections": [
+      {
+        "Date": "2017-08-22",
+        "Result": 0,
+        "Reason": 5,
+        "Violations": [
+          {
+            "Description": "38. Adequate ventilation and lighting; designated areas, use",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "39. Thermometers provided and accurate",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2017-08-22",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "38. Adequate ventilation and lighting; designated areas, use",
+            "Status": 3
+          },
+          {
+            "Description": "39. Thermometers provided and accurate",
+            "Status": 3
+          },
+          {
+            "Description": "42. Garbage/refuse properly disposed; facilities maintained",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2016-09-21",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "23. No insects, rodents, birds or animals present",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "32. Food properly labeled \u0026 honestly presented",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2015-07-09",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "06. Adequate hand washing facilities:  supplied and accessible",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "32. Food properly labeled \u0026 honestly presented",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "43. Toilet facilities: properly constructed, supplied, cleaned",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "44. Premises; personal/cleaning items; vermin proofing",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2014-07-08",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "Food storage; food storage containers identified",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2013-09-09",
+        "Result": 0,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "Food storage; food storage containers identified",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Hot and cold water available",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Premises; personal/cleaning items; vermin-proofing",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2013-02-06",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "Premises; personal/cleaning items; vermin-proofing",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      }
+    ]
+  },
+  "PR0000630": {
+    "Id": "PR0000630",
+    "Name": "HARRYS HOFBRAU",
+    "Address": "1909 EL CAMINO REAL",
+    "City": "REDWOOD CITY",
+    "Zip": "94063",
+    "Lat": 37.477847,
+    "Long": -122.223652,
+    "LastDate": "2017-05-08",
+    "LastResult": 1,
+    "LastViolations": 6,
+    "Inspections": [
+      {
+        "Date": "2017-05-08",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "07. Proper hot and cold holding temperatures",
+            "Status": 3
+          },
+          {
+            "Description": "23. No insects, rodents, birds or animals present",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "33. Nonfood contact surfaces clean",
+            "Status": 3
+          },
+          {
+            "Description": "35. Equipment/utensils-approved; installed; clean; good repair; capacity (prep sinks, refrigerators)",
+            "Status": 3
+          },
+          {
+            "Description": "36. Equipment, utensils and linens: storage and use (CO2 tanks)",
+            "Status": 3
+          },
+          {
+            "Description": "45. Floors, walls and ceiling: built, maintained and clean",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2016-04-06",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "07. Proper hot and cold holding temperatures",
+            "Degree": 1,
+            "Status": 3
+          },
+          {
+            "Description": "09. Proper cooling methods",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "35. Equipment/utensils-approved; installed; clean; good repair; capacity (prep sinks, refrigerators)",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2015-11-18",
+        "Result": 0,
+        "Reason": 4
+      },
+      {
+        "Date": "2015-03-31",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "14. Food contact surfaces: clean and sanitized",
+            "Degree": 1,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2014-12-30",
+        "Result": 0,
+        "Reason": 5
+      },
+      {
+        "Date": "2014-10-04",
+        "Result": 0,
+        "Reason": 3
+      },
+      {
+        "Date": "2014-10-04",
+        "Result": 0,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "Food storage; food storage containers identified",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Proper hot and cold holding temperatures",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2014-03-20",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "CAMPY FACILITY ASSESSMENT"
+      },
+      {
+        "Date": "2014-03-13",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "REPORT REVIEW"
+      },
+      {
+        "Date": "2013-10-24",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "IN-SERVICE TRAINING-TRAINER"
+      },
+      {
+        "Date": "2013-10-16",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "CAMPY INTERVIEW",
+        "Violations": [
+          {
+            "Description": "Equipment/Utensils - approved; installed; clean; g",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2013-10-12",
+        "Result": 0,
+        "Reason": 2
+      },
+      {
+        "Date": "2013-10-05",
+        "Result": 0,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "Food storage; food storage containers identified",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      }
+    ]
+  },
+  "PR0000667": {
+    "Id": "PR0000667",
+    "Name": "ENCORE PERFORMANCE",
+    "Address": "2992 SPRING ST",
+    "City": "REDWOOD CITY",
+    "Zip": "94063",
+    "Lat": 37.481239,
+    "Long": -122.202915,
+    "LastDate": "2017-02-07",
+    "LastResult": 1,
+    "LastViolations": 0,
+    "Inspections": [
+      {
+        "Date": "2017-02-07",
+        "Result": 1,
+        "Reason": 2
+      },
+      {
+        "Date": "2016-10-06",
+        "Result": 1,
+        "Reason": 2
+      },
+      {
+        "Date": "2015-06-29",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "01b. Food safety certification and food handler cards: valid, available for review",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2014-04-01",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "CAMPY INTERVIEW",
+        "Violations": [
+          {
+            "Description": "Warewashing facilities: installed, maintained, use",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2014-01-17",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "CONSULTATION"
+      },
+      {
+        "Date": "2013-10-29",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "NO ACTION"
+      },
+      {
+        "Date": "2013-10-04",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "CAMPY FACILITY ASSESSMENT"
+      },
+      {
+        "Date": "2013-01-22",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2
+      }
+    ]
+  },
+  "PR0000711": {
+    "Id": "PR0000711",
+    "Name": "Kentucky Fried Chicken",
+    "Address": "659 Woodside Rd",
+    "City": "Redwood City",
+    "Zip": "94061",
+    "Lat": 37.468386,
+    "Long": -122.223692,
+    "LastDate": "2017-07-11",
+    "LastResult": 1,
+    "LastViolations": 3,
+    "Inspections": [
+      {
+        "Date": "2017-07-11",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "21. Hot and cold water available",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "33. Nonfood contact surfaces clean",
+            "Status": 3
+          },
+          {
+            "Description": "44. Premises; personal/cleaning items; vermin proofing",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2016-11-01",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "33. Nonfood contact surfaces clean",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2016-01-12",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "38. Adequate ventilation and lighting; designated areas, use",
+            "Status": 3
+          },
+          {
+            "Description": "44. Premises; personal/cleaning items; vermin proofing",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2015-03-31",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "21. Hot and cold water available",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "44. Premises; personal/cleaning items; vermin proofing",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2014-02-26",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "CAMPY FACILITY ASSESSMENT"
+      },
+      {
+        "Date": "2013-11-21",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "IN-SERVICE TRAINING-TRAINER"
+      },
+      {
+        "Date": "2013-09-04",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "CAMPY INTERVIEW"
+      },
+      {
+        "Date": "2013-05-24",
+        "Result": 0,
+        "Reason": 3
+      },
+      {
+        "Date": "2013-05-10",
+        "Result": 1,
+        "Score": 85,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "Floors, walls and ceilings: built, maintained, and",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Hands clean and properly washed; gloves used prope",
+            "Degree": 3,
+            "Status": 3
+          },
+          {
+            "Description": "Hot and cold water available",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      }
+    ]
+  },
+  "PR0000829": {
+    "Id": "PR0000829",
+    "Name": "Zorbas Avanti Pizza",
+    "Address": "220 S B St",
+    "City": "San Mateo",
+    "Zip": "94402",
+    "Lat": 37.56604714200006,
+    "Long": -122.32304792399998,
+    "LastDate": "2014-03-27",
+    "LastResult": 1,
+    "LastViolations": 2,
+    "Inspections": [
+      {
+        "Date": "2014-03-27",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "NO ACTION"
+      },
+      {
+        "Date": "2013-12-13",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "CONSULTATION"
+      },
+      {
+        "Date": "2013-10-24",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "CAMPY INTERVIEW"
+      },
+      {
+        "Date": "2013-02-07",
+        "Result": 1,
+        "Score": 85,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "Food storage; food storage containers identified",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Proper eating, tasting, drinking or tobacco use",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      }
+    ]
+  },
+  "PR0001396": {
+    "Id": "PR0001396",
+    "Name": "JASON CAFE",
+    "Address": "1246 EL CAMINO REAL",
+    "City": "MENLO PARK",
+    "Zip": "94025",
+    "Lat": 37.454652,
+    "Long": -122.18502,
+    "LastDate": "2017-06-13",
+    "LastResult": 1,
+    "LastViolations": 2,
+    "Inspections": [
+      {
+        "Date": "2017-06-13",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "38. Adequate ventilation and lighting; designated areas, use",
+            "Status": 3
+          },
+          {
+            "Description": "45. Floors, walls and ceiling: built, maintained and clean",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2015-04-06",
+        "Result": 0,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "01a. Demonstration of knowledge",
+            "Degree": 2,
+            "Status": 2
+          },
+          {
+            "Description": "01b. Food safety certification and food handler cards: valid, available for review",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "07. Proper hot and cold holding temperatures",
+            "Degree": 1,
+            "Status": 3
+          },
+          {
+            "Description": "33. Nonfood contact surfaces clean",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "35. Equipment/utensils-approved; installed; clean; good repair; capacity (prep sinks, refrigerators)",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "36. Equipment, utensils and linens: storage and use (CO2 tanks)",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "40. Wiping cloths; properly used and stored",
+            "Degree": 2,
+            "Status": 2
+          },
+          {
+            "Description": "45. Floors, walls and ceiling: built, maintained and clean",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2014-02-27",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "CAMPY FACILITY ASSESSMENT"
+      },
+      {
+        "Date": "2014-02-24",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "CAMPY INTERVIEW"
+      },
+      {
+        "Date": "2013-11-21",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "IN-SERVICE TRAINING-TRAINER"
+      },
+      {
+        "Date": "2013-10-30",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "CAMPY FACILITY ASSESSMENT"
+      },
+      {
+        "Date": "2013-10-09",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "CAMPY INTERVIEW"
+      }
+    ]
+  },
+  "PR0001477": {
+    "Id": "PR0001477",
+    "Name": "CARLS JR RESTAURANT",
+    "Address": "1001 VETERANS BLVD",
+    "City": "REDWOOD CITY",
+    "Zip": "94063",
+    "Lat": 37.490026,
+    "Long": -122.226199,
+    "LastDate": "2017-09-15",
+    "LastResult": 1,
+    "LastViolations": 5,
+    "Inspections": [
+      {
+        "Date": "2017-09-15",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "23. No insects, rodents, birds or animals present",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "33. Nonfood contact surfaces clean",
+            "Status": 3
+          },
+          {
+            "Description": "35. Equipment/utensils-approved; installed; clean; good repair; capacity (prep sinks, refrigerators)",
+            "Status": 3
+          },
+          {
+            "Description": "42. Garbage/refuse properly disposed; facilities maintained",
+            "Status": 3
+          },
+          {
+            "Description": "45. Floors, walls and ceiling: built, maintained and clean",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2016-12-20",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "PROGRAM STANDARDIZATION/AUDITING"
+      },
+      {
+        "Date": "2016-12-19",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "05. Hands clean and properly washed; proper glove use",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "36. Equipment, utensils and linens: storage and use (CO2 tanks)",
+            "Status": 3
+          },
+          {
+            "Description": "39. Thermometers provided and accurate",
+            "Status": 3
+          },
+          {
+            "Description": "45. Floors, walls and ceiling: built, maintained and clean",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2015-12-29",
+        "Result": 1,
+        "Reason": 5
+      },
+      {
+        "Date": "2015-12-29",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "14. Food contact surfaces: clean and sanitized",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "45. Floors, walls and ceiling: built, maintained and clean",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2015-01-15",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "30. Food storage; food storage containers identified",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "45. Floors, walls and ceiling: built, maintained and clean",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2014-02-11",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "CAMPY FACILITY ASSESSMENT"
+      },
+      {
+        "Date": "2013-09-12",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "CAMPY INTERVIEW"
+      },
+      {
+        "Date": "2013-08-20",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "Floors, walls and ceilings: built, maintained, and",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Premises; personal/cleaning items; vermin-proofing",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2013-02-19",
+        "Result": 0,
+        "Reason": 4
+      },
+      {
+        "Date": "2013-01-15",
+        "Result": 0,
+        "Reason": 4
+      },
+      {
+        "Date": "2013-01-15",
+        "Result": 3,
+        "Reason": 4,
+        "Violations": [
+          {
+            "Description": "Sewage and wastewater properly disposed",
+            "Degree": 1,
+            "Status": 3
+          }
+        ]
+      }
+    ]
+  },
+  "PR0001602": {
+    "Id": "PR0001602",
+    "Name": "LORENZOS SANDWICH SHOP",
+    "Address": "911 VILLA",
+    "City": "BELMONT",
+    "Zip": "94002",
+    "Lat": 37.512579,
+    "Long": -122.293425,
+    "LastDate": "2016-03-12",
+    "LastResult": 1,
+    "LastViolations": 1,
+    "Inspections": [
+      {
+        "Date": "2016-03-12",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "EDUCATIONAL INSPECTION"
+      },
+      {
+        "Date": "2016-03-12",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "47. Signs posted; last inspection report available",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2014-06-05",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2
+      },
+      {
+        "Date": "2013-04-25",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2
+      }
+    ]
+  },
+  "PR0002449": {
+    "Id": "PR0002449",
+    "Name": "ROUND TABLE PIZZA",
+    "Address": "20 CHESTNUT AVE",
+    "City": "SOUTH SAN FRANCISCO",
+    "Zip": "94080",
+    "Lat": 37.656463,
+    "Long": -122.432013,
+    "LastDate": "2017-02-07",
+    "LastResult": 1,
+    "LastViolations": 2,
+    "Inspections": [
+      {
+        "Date": "2017-02-07",
+        "Result": 1,
+        "Reason": 3,
+        "Violations": [
+          {
+            "Description": "07. Proper hot and cold holding temperatures",
+            "Status": 2
+          },
+          {
+            "Description": "14. Food contact surfaces: clean and sanitized",
+            "Status": 2
+          }
+        ]
+      },
+      {
+        "Date": "2017-02-06",
+        "Result": 2,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "01b. Food safety certification and food handler cards: valid, available for review",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "07. Proper hot and cold holding temperatures",
+            "Degree": 1,
+            "Status": 3
+          },
+          {
+            "Description": "14. Food contact surfaces: clean and sanitized",
+            "Degree": 1,
+            "Status": 3
+          },
+          {
+            "Description": "33. Nonfood contact surfaces clean",
+            "Status": 3
+          },
+          {
+            "Description": "35. Equipment/utensils-approved; installed; clean; good repair; capacity (prep sinks, refrigerators)",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2016-03-15",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "01b. Food safety certification and food handler cards: valid, available for review",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "06. Adequate hand washing facilities:  supplied and accessible",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "33. Nonfood contact surfaces clean",
+            "Status": 3
+          },
+          {
+            "Description": "34. Ware wash facilities: installed, maintained, used; test strips",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2014-11-18",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2
+      },
+      {
+        "Date": "2014-09-10",
+        "Result": 0,
+        "Reason": 4
+      },
+      {
+        "Date": "2014-09-10",
+        "Result": 1,
+        "Score": 70,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "Adequate handwashing facilities supplied \u0026 accessi",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Food contact surfaces: clean and sanitized",
+            "Degree": 1,
+            "Status": 3
+          },
+          {
+            "Description": "No rodents, insects, birds, or animals",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Premises; personal/cleaning items; vermin-proofing",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Wiping cloths: properly used and stored",
+            "Degree": 1,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2014-04-08",
+        "Result": 1,
+        "Score": 85,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "Adequate handwashing facilities supplied \u0026 accessi",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Food contact surfaces: clean and sanitized",
+            "Degree": 1,
+            "Status": 3
+          },
+          {
+            "Description": "Wiping cloths: properly used and stored",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2013-08-16",
+        "Result": 1,
+        "Score": 70,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "Demonstration of knowledge; food mgr certificate",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Food separated and protected",
+            "Status": 3
+          },
+          {
+            "Description": "Signs posted; last inspection report available",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2013-02-15",
+        "Result": 1,
+        "Score": 85,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "Adequate handwashing facilities supplied \u0026 accessi",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Demonstration of knowledge; food mgr certificate",
+            "Degree": 1,
+            "Status": 3
+          },
+          {
+            "Description": "Signs posted; last inspection report available",
+            "Status": 3
+          },
+          {
+            "Description": "Wiping cloths: properly used and stored",
+            "Status": 3
+          }
+        ]
+      }
+    ]
+  },
+  "PR0003097": {
+    "Id": "PR0003097",
+    "Name": "SPRING VALLEY ELEMENTARY",
+    "Address": "817 MURCHISON DR",
+    "City": "MILLBRAE",
+    "Zip": "94030",
+    "Lat": 37.59172,
+    "Long": -122.391303,
+    "LastDate": "2017-09-27",
+    "LastResult": 1,
+    "LastViolations": 0,
+    "Inspections": [
+      {
+        "Date": "2017-09-27",
+        "Result": 1,
+        "Reason": 2
+      },
+      {
+        "Date": "2017-03-01",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "34. Ware wash facilities: installed, maintained, used; test strips",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2016-08-31",
+        "Result": 1,
+        "Reason": 2
+      },
+      {
+        "Date": "2016-02-09",
+        "Result": 1,
+        "Reason": 2
+      },
+      {
+        "Date": "2015-09-22",
+        "Result": 1,
+        "Reason": 2
+      },
+      {
+        "Date": "2014-10-23",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2
+      },
+      {
+        "Date": "2014-01-17",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "Food in good condition, safe and unadulterated",
+            "Degree": 2,
+            "Status": 2
+          }
+        ]
+      },
+      {
+        "Date": "2013-10-22",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2
+      },
+      {
+        "Date": "2013-02-05",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2
+      }
+    ]
+  },
+  "PR0023356": {
+    "Id": "PR0023356",
+    "Name": "Subway Sandwiches",
+    "Address": "150 Old County Rd",
+    "City": "Brisbane",
+    "Zip": "94005",
+    "Lat": 37.685334289000025,
+    "Long": -122.40082241799996,
+    "LastDate": "2014-01-13",
+    "LastResult": 1,
+    "LastViolations": 2,
+    "Inspections": [
+      {
+        "Date": "2014-01-13",
+        "Result": 1,
+        "Score": 85,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "Equipment/Utensils - approved; installed; clean; g",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Warewashing facilities: installed, maintained, use",
+            "Degree": 2,
+            "Status": 2
+          }
+        ]
+      },
+      {
+        "Date": "2013-10-02",
+        "Result": 0,
+        "Reason": 4
+      },
+      {
+        "Date": "2013-04-18",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2
+      }
+    ]
+  },
+  "PR0031870": {
+    "Id": "PR0031870",
+    "Name": "ORMONDALE ELEMENTARY SCHOOL",
+    "Address": "200 SHAWNEE PASS",
+    "City": "PORTOLA VALLEY",
+    "Zip": "94028",
+    "Lat": 37.381517,
+    "Long": -122.218557,
+    "LastDate": "2017-09-05",
+    "LastResult": 1,
+    "LastViolations": 0,
+    "Inspections": [
+      {
+        "Date": "2017-09-05",
+        "Result": 1,
+        "Reason": 2
+      },
+      {
+        "Date": "2017-05-16",
+        "Result": 1,
+        "Reason": 2
+      },
+      {
+        "Date": "2016-09-13",
+        "Result": 1,
+        "Reason": 2
+      },
+      {
+        "Date": "2016-04-21",
+        "Result": 1,
+        "Reason": 2
+      },
+      {
+        "Date": "2015-04-22",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "NO ACTION"
+      },
+      {
+        "Date": "2015-02-11",
+        "Result": 0,
+        "Reason": 5
+      },
+      {
+        "Date": "2015-02-09",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "07. Proper hot and cold holding temperatures",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "39. Thermometers provided and accurate",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2014-03-31",
+        "Result": 0,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "Proper hot and cold holding temperatures",
+            "Degree": 3,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2013-11-25",
+        "Result": 1,
+        "Score": 85,
+        "Reason": 2
+      },
+      {
+        "Date": "2013-04-23",
+        "Result": 1,
+        "Score": 70,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "Equipment/Utensils - approved; installed; clean; g",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Nonfood-contact surfaces clean",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Proper hot and cold holding temperatures",
+            "Degree": 1,
+            "Status": 3
+          }
+        ]
+      }
+    ]
+  },
+  "PR0033733": {
+    "Id": "PR0033733",
+    "Name": "MILLWOOD INN",
+    "Address": "1375 EL CAMINO REAL",
+    "City": "MILLBRAE",
+    "Zip": "94030",
+    "Lat": 37.609871,
+    "Long": -122.40115,
+    "LastDate": "2017-09-18",
+    "LastResult": 1,
+    "LastViolations": 1,
+    "Inspections": [
+      {
+        "Date": "2017-09-18",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "30. Food storage; food storage containers identified",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2016-12-06",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "21. Hot and cold water available",
+            "Degree": 1,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2014-08-12",
+        "Result": 1,
+        "Score": 85,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "Signs posted; last inspection report available",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Thermometers provided and accurate",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2013-12-11",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "Consumer self service",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2013-01-08",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2
+      }
+    ]
+  },
+  "PR0038396": {
+    "Id": "PR0038396",
+    "Name": "LOS ROBLES MAGNET ACADEMY",
+    "Address": "2450 RALMAR ST",
+    "City": "EAST PALO ALTO",
+    "Zip": "94303",
+    "Lat": 37.473899,
+    "Long": -122.146547,
+    "LastDate": "2017-10-03",
+    "LastResult": 1,
+    "LastViolations": 1,
+    "Inspections": [
+      {
+        "Date": "2017-10-03",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "38. Adequate ventilation and lighting; designated areas, use",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2017-06-13",
+        "Result": 0,
+        "Reason": 2
+      },
+      {
+        "Date": "2016-12-14",
+        "Result": 1,
+        "Reason": 2
+      },
+      {
+        "Date": "2014-12-16",
+        "Result": 0,
+        "Reason": 2
+      },
+      {
+        "Date": "2014-05-07",
+        "Result": 0,
+        "Reason": 2
+      },
+      {
+        "Date": "2013-12-11",
+        "Result": 0,
+        "Reason": 2
+      },
+      {
+        "Date": "2013-02-22",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "IN-SERVICE TRAINING-TRAINEE"
+      },
+      {
+        "Date": "2013-02-22",
+        "Result": 1,
+        "Score": 85,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "Adequate handwashing facilities supplied \u0026 accessi",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      }
+    ]
+  },
+  "PR0038521": {
+    "Id": "PR0038521",
+    "Name": "CHEVRON STATION INC",
+    "Address": "1399 WILLOW RD",
+    "City": "MENLO PARK",
+    "Zip": "94025",
+    "Lat": 37.479283689000056,
+    "Long": -122.15175574899996,
+    "LastDate": "2015-07-08",
+    "LastResult": 1,
+    "LastViolations": 0,
+    "Inspections": [
+      {
+        "Date": "2015-07-08",
+        "Result": 1,
+        "Reason": 2
+      },
+      {
+        "Date": "2013-12-10",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2
+      }
+    ]
+  },
+  "PR0042481": {
+    "Id": "PR0042481",
+    "Name": "AFC SUSHI @ SAFEWAY #999",
+    "Address": "921 E HILLSDALE BLVD",
+    "City": "FOSTER CITY",
+    "Zip": "94404",
+    "Lat": 37.555663,
+    "Long": -122.275553,
+    "LastDate": "2017-06-29",
+    "LastResult": 1,
+    "LastViolations": 0,
+    "Inspections": [
+      {
+        "Date": "2017-06-29",
+        "Result": 1,
+        "Reason": 2
+      },
+      {
+        "Date": "2014-06-24",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2
+      },
+      {
+        "Date": "2013-05-14",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2
+      }
+    ]
+  },
+  "PR0045811": {
+    "Id": "PR0045811",
+    "Name": "GATE WAY CAFE",
+    "Address": "1820 GATEWAY DR #111",
+    "City": "SAN MATEO",
+    "Zip": "94404",
+    "Lat": 37.557116,
+    "Long": -122.280464,
+    "LastDate": "2017-12-07",
+    "LastResult": 1,
+    "LastViolations": 0,
+    "Inspections": [
+      {
+        "Date": "2017-12-07",
+        "Result": 1,
+        "Reason": 2
+      },
+      {
+        "Date": "2016-10-18",
+        "Result": 1,
+        "Reason": 2
+      },
+      {
+        "Date": "2013-09-25",
+        "Result": 0,
+        "Reason": 5
+      },
+      {
+        "Date": "2013-07-29",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2
+      }
+    ]
+  },
+  "PR0048854": {
+    "Id": "PR0048854",
+    "Name": "CALIFORNIA LIFESTYLE",
+    "Address": "BOARD AREA F, HUB TERM 3",
+    "City": "SFIA",
+    "Zip": "94128",
+    "Lat": 37.62250947100006,
+    "Long": -122.39519978799996,
+    "LastDate": "2015-05-27",
+    "LastResult": 1,
+    "LastViolations": 0,
+    "Inspections": [
+      {
+        "Date": "2015-05-27",
+        "Result": 1,
+        "Reason": 2
+      },
+      {
+        "Date": "2013-12-18",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2
+      }
+    ]
+  },
+  "PR0049583": {
+    "Id": "PR0049583",
+    "Name": "LA CORNETA TAQUERIA",
+    "Address": "1123 BURLINGAME AVE",
+    "City": "BURLINGAME",
+    "Zip": "94010",
+    "Lat": 37.579479,
+    "Long": -122.3458,
+    "LastDate": "2016-11-03",
+    "LastResult": 1,
+    "LastViolations": 4,
+    "Inspections": [
+      {
+        "Date": "2016-11-03",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "01a. Demonstration of knowledge",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "06. Adequate hand washing facilities:  supplied and accessible",
+            "Degree": 1,
+            "Status": 3
+          },
+          {
+            "Description": "30. Food storage; food storage containers identified",
+            "Status": 3
+          },
+          {
+            "Description": "36. Equipment, utensils and linens: storage and use (CO2 tanks)",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2015-10-15",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "EDUCATIONAL INSPECTION"
+      },
+      {
+        "Date": "2015-10-15",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "04. Proper eating, tasting, drinking or tobacco use",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "06. Adequate hand washing facilities:  supplied and accessible",
+            "Status": 2
+          },
+          {
+            "Description": "07. Proper hot and cold holding temperatures",
+            "Degree": 1,
+            "Status": 2
+          },
+          {
+            "Description": "09. Proper cooling methods",
+            "Status": 3
+          },
+          {
+            "Description": "35. Equipment/utensils-approved; installed; clean; good repair; capacity (prep sinks, refrigerators)",
+            "Status": 3
+          },
+          {
+            "Description": "36. Equipment, utensils and linens: storage and use (CO2 tanks)",
+            "Status": 3
+          },
+          {
+            "Description": "47. Signs posted; last inspection report available",
+            "Status": 3
+          },
+          {
+            "Description": "48. Permit available",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2015-01-20",
+        "Result": 0,
+        "Reason": 4,
+        "Violations": [
+          {
+            "Description": "30. Food storage; food storage containers identified",
+            "Status": 2
+          },
+          {
+            "Description": "33. Nonfood contact surfaces clean",
+            "Status": 3
+          },
+          {
+            "Description": "38. Adequate ventilation and lighting; designated areas, use",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2014-11-07",
+        "Result": 0,
+        "Reason": 4,
+        "Violations": [
+          {
+            "Description": "Food separated and protected",
+            "Status": 2
+          },
+          {
+            "Description": "Hands clean and properly washed; gloves used prope",
+            "Degree": 1,
+            "Status": 2
+          },
+          {
+            "Description": "Proper hot and cold holding temperatures",
+            "Status": 2
+          }
+        ]
+      },
+      {
+        "Date": "2014-11-07",
+        "Result": 1,
+        "Score": 85,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "Food separated and protected",
+            "Status": 2
+          },
+          {
+            "Description": "Hands clean and properly washed; gloves used prope",
+            "Degree": 1,
+            "Status": 2
+          },
+          {
+            "Description": "Proper hot and cold holding temperatures",
+            "Status": 2
+          }
+        ]
+      },
+      {
+        "Date": "2014-10-14",
+        "Result": 0,
+        "Reason": 4,
+        "Violations": [
+          {
+            "Description": "Adequate handwashing facilities supplied \u0026 accessi",
+            "Degree": 2,
+            "Status": 2
+          },
+          {
+            "Description": "Signs posted; last inspection report available",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Toilet facilities: properly constructed, supplied,",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2014-02-11",
+        "Result": 0,
+        "Reason": 3
+      },
+      {
+        "Date": "2014-02-07",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "CAMPY FACILITY ASSESSMENT",
+        "Violations": [
+          {
+            "Description": "Food contact surfaces: clean and sanitized",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2014-02-05",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "CAMPY INTERVIEW",
+        "Violations": [
+          {
+            "Description": "Food contact surfaces: clean and sanitized",
+            "Status": 3
+          },
+          {
+            "Description": "Wiping cloths: properly used and stored",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2013-12-04",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "CONSULTATION"
+      },
+      {
+        "Date": "2013-09-16",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "CAMPY FACILITY ASSESSMENT"
+      },
+      {
+        "Date": "2013-09-09",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "SURVEY/FIELD STUDY",
+        "Violations": [
+          {
+            "Description": "Food separated and protected",
+            "Status": 3
+          },
+          {
+            "Description": "Proper hot and cold holding temperatures",
+            "Status": 3
+          },
+          {
+            "Description": "Warewashing facilities: installed, maintained, use",
+            "Status": 3
+          },
+          {
+            "Description": "Wiping cloths: properly used and stored",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2013-05-06",
+        "Result": 0,
+        "Reason": 5
+      },
+      {
+        "Date": "2013-05-06",
+        "Result": 1,
+        "Score": 70,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "Proper hot and cold holding temperatures",
+            "Degree": 1,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2013-04-18",
+        "Result": 0,
+        "Reason": 5
+      },
+      {
+        "Date": "2013-04-14",
+        "Result": 0,
+        "Reason": 2
+      },
+      {
+        "Date": "2013-04-04",
+        "Result": 1,
+        "Score": 85,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "Food separated and protected",
+            "Status": 3
+          },
+          {
+            "Description": "Food storage; food storage containers identified",
+            "Status": 3
+          }
+        ]
+      }
+    ]
+  },
+  "PR0050662": {
+    "Id": "PR0050662",
+    "Name": "PORTOBELLO GRILL",
+    "Address": "175 MIDDLEFIELD RD",
+    "City": "REDWOOD CITY",
+    "Zip": "94063",
+    "Lat": 37.480114462000074,
+    "Long": -122.21707301199996,
+    "LastDate": "2016-11-01",
+    "LastResult": 1,
+    "LastViolations": 7,
+    "Inspections": [
+      {
+        "Date": "2016-11-01",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "06. Adequate hand washing facilities:  supplied and accessible",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "07. Proper hot and cold holding temperatures",
+            "Status": 3
+          },
+          {
+            "Description": "19. Consumer advisory provided",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "35. Equipment/utensils-approved; installed; clean; good repair; capacity (prep sinks, refrigerators)",
+            "Status": 3
+          },
+          {
+            "Description": "36. Equipment, utensils and linens: storage and use (CO2 tanks)",
+            "Status": 3
+          },
+          {
+            "Description": "38. Adequate ventilation and lighting; designated areas, use",
+            "Status": 3
+          },
+          {
+            "Description": "45. Floors, walls and ceiling: built, maintained and clean",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2015-07-10",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "EDUCATIONAL INSPECTION"
+      },
+      {
+        "Date": "2015-07-10",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "01b. Food safety certification and food handler cards: valid, available for review",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "07. Proper hot and cold holding temperatures",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "09. Proper cooling methods",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "19. Consumer advisory provided",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "23. No insects, rodents, birds or animals present",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "26. Approved thawing methods in use",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "27. Food separated and protected",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "35. Equipment/utensils-approved; installed; clean; good repair; capacity (prep sinks, refrigerators)",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "41. Plumbing; fixtures, back flow devices, drainage",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "45. Floors, walls and ceiling: built, maintained and clean",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2014-07-08",
+        "Result": 1,
+        "Score": 85,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "Equipment/Utensils - approved; installed; clean; g",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Floors, walls and ceilings: built, maintained, and",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Hands clean and properly washed; gloves used prope",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2013-08-22",
+        "Result": 0,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "Equipment/Utensils - approved; installed; clean; g",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Floors, walls and ceilings: built, maintained, and",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Food contact surfaces: clean and sanitized",
+            "Degree": 1,
+            "Status": 3
+          },
+          {
+            "Description": "No rodents, insects, birds, or animals",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Proper hot and cold holding temperatures",
+            "Degree": 1,
+            "Status": 3
+          },
+          {
+            "Description": "VOLUNTARY CONDEMNATION AND DESTRUCTION",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Wiping cloths: properly used and stored",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2013-06-25",
+        "Result": 0,
+        "Reason": 5,
+        "Violations": [
+          {
+            "Description": "Equipment/Utensils - approved; installed; clean; g",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Floors, walls and ceilings: built, maintained, and",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "No rodents, insects, birds, or animals",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Proper hot and cold holding temperatures",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Wiping cloths: properly used and stored",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      }
+    ]
+  },
+  "PR0052282": {
+    "Id": "PR0052282",
+    "Name": "PANORAMA ELEMENTARY SCHOOL",
+    "Address": "25 BELLEVUE",
+    "City": "DALY CITY",
+    "Zip": "94014",
+    "Lat": 37.706911,
+    "Long": -122.437381,
+    "LastDate": "2017-10-30",
+    "LastResult": 1,
+    "LastViolations": 1,
+    "Inspections": [
+      {
+        "Date": "2017-10-30",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "21. Hot and cold water available",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2017-03-29",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "06. Adequate hand washing facilities:  supplied and accessible",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2016-11-09",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "C1 Referral",
+            "Status": 3
+          },
+          {
+            "Description": "C3 Samples",
+            "Status": 3
+          },
+          {
+            "Description": "C4 Cease/Desist",
+            "Status": 3
+          },
+          {
+            "Description": "C5 Impoundment",
+            "Status": 3
+          },
+          {
+            "Description": "C6 Impound Released",
+            "Status": 3
+          },
+          {
+            "Description": "C7 Polystyrene",
+            "Status": 3
+          },
+          {
+            "Description": "C8 Stormwater",
+            "Status": 3
+          },
+          {
+            "Description": "C9 Plastic Ban",
+            "Status": 3
+          },
+          {
+            "Description": "E1 Placard Posted",
+            "Status": 3
+          },
+          {
+            "Description": "E2 Photo Documentation",
+            "Status": 3
+          },
+          {
+            "Description": "E3 Hearing",
+            "Status": 3
+          },
+          {
+            "Description": "E4 Re-Open",
+            "Status": 3
+          },
+          {
+            "Description": "E5 Transfat",
+            "Status": 3
+          },
+          {
+            "Description": "E6 Menu",
+            "Status": 3
+          },
+          {
+            "Description": "E7 Change of Ownership - Denied",
+            "Status": 3
+          },
+          {
+            "Description": "E8 Change of Ownership - Approved",
+            "Status": 3
+          },
+          {
+            "Description": "E9 Change of Ownership - Pending",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2016-08-09",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "CONSULTATION"
+      },
+      {
+        "Date": "2016-04-12",
+        "Result": 1,
+        "Reason": 2
+      },
+      {
+        "Date": "2015-05-11",
+        "Result": 1,
+        "Reason": 2
+      },
+      {
+        "Date": "2014-12-08",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2
+      },
+      {
+        "Date": "2014-04-25",
+        "Result": 0,
+        "Reason": 2
+      },
+      {
+        "Date": "2013-11-26",
+        "Result": 0,
+        "Reason": 2
+      },
+      {
+        "Date": "2013-02-19",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2
+      }
+    ]
+  },
+  "PR0056873": {
+    "Id": "PR0056873",
+    "Name": "Yummy World",
+    "Address": "2212 El Camino Real",
+    "City": "San Mateo",
+    "Zip": "94403",
+    "Lat": 37.54607804400007,
+    "Long": -122.30747968399999,
+    "LastDate": "2013-12-18",
+    "LastResult": 0,
+    "LastViolations": 0,
+    "Inspections": [
+      {
+        "Date": "2013-12-18",
+        "Result": 0,
+        "Reason": 5
+      }
+    ]
+  },
+  "PR0060625": {
+    "Id": "PR0060625",
+    "Name": "TOFU YU, LLC",
+    "Address": "2618 8TH ST",
+    "City": "BERKELEY",
+    "Zip": "94710",
+    "Lat": 37.85796040100007,
+    "Long": -122.29219120899995,
+    "LastDate": "2015-06-11",
+    "LastResult": 0,
+    "LastViolations": 0,
+    "Inspections": [
+      {
+        "Date": "2015-06-11",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "REPORT REVIEW"
+      }
+    ]
+  },
+  "PR0060995": {
+    "Id": "PR0060995",
+    "Name": "EARTHLY DELIGHTS",
+    "Address": "378 SAN PEDRO RD",
+    "City": "HALF MOON BAY",
+    "Zip": "94019",
+    "Lat": 37.506679,
+    "Long": -122.46444,
+    "LastDate": "2015-11-12",
+    "LastResult": 1,
+    "LastViolations": 0,
+    "Inspections": [
+      {
+        "Date": "2015-11-12",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "REPORT REVIEW"
+      },
+      {
+        "Date": "2014-11-15",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2
+      },
+      {
+        "Date": "2014-11-14",
+        "Result": 0,
+        "Reason": 2
+      },
+      {
+        "Date": "2014-09-27",
+        "Result": 1,
+        "Score": 85,
+        "Reason": 2
+      },
+      {
+        "Date": "2013-11-15",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2
+      },
+      {
+        "Date": "2013-08-31",
+        "Result": 0,
+        "Reason": 2
+      }
+    ]
+  },
+  "PR0061930": {
+    "Id": "PR0061930",
+    "Name": "Gateway Shell #146",
+    "Address": "679 HICKEY BLVD",
+    "City": "PACIFICA",
+    "Zip": "94044",
+    "Lat": 37.65938,
+    "Long": -122.478253,
+    "LastDate": "2017-06-05",
+    "LastResult": 1,
+    "LastViolations": 1,
+    "Inspections": [
+      {
+        "Date": "2017-06-05",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "06. Adequate hand washing facilities:  supplied and accessible",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2016-02-25",
+        "Result": 1,
+        "Reason": 2
+      },
+      {
+        "Date": "2014-12-24",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2
+      },
+      {
+        "Date": "2013-12-16",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2
+      }
+    ]
+  },
+  "PR0063712": {
+    "Id": "PR0063712",
+    "Name": "Breathe California",
+    "Address": "2171 Junipero Serra Blvd Ste 720",
+    "City": "Daly City",
+    "Zip": "94014",
+    "Lat": 37.698341715000026,
+    "Long": -122.47066468299994,
+    "LastDate": "2014-07-12",
+    "LastResult": 1,
+    "LastViolations": 1,
+    "Inspections": [
+      {
+        "Date": "2014-07-12",
+        "Result": 0,
+        "Reason": 2
+      },
+      {
+        "Date": "2014-07-11",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "CONSULTATION"
+      },
+      {
+        "Date": "2013-07-13",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "Adequate handwashing facilities supplied \u0026 accessi",
+            "Degree": 2,
+            "Status": 2
+          }
+        ]
+      },
+      {
+        "Date": "2013-05-01",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "REPORT REVIEW"
+      }
+    ]
+  },
+  "PR0065170": {
+    "Id": "PR0065170",
+    "Name": "LILYS CREPERIE",
+    "Address": "108 CRYSTAL SPRINGS VILLAGE",
+    "City": "SAN MATEO",
+    "Zip": "94402",
+    "Lat": 37.55277868700006,
+    "Long": -122.33941929599996,
+    "LastDate": "2016-06-06",
+    "LastResult": 1,
+    "LastViolations": 0,
+    "Inspections": [
+      {
+        "Date": "2016-06-06",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "PROGRAM STANDARDIZATION/AUDITING"
+      },
+      {
+        "Date": "2014-10-14",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2
+      },
+      {
+        "Date": "2014-01-21",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2
+      },
+      {
+        "Date": "2013-07-19",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "Demonstration of knowledge; food mgr certificate",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Warewashing facilities: installed, maintained, use",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2013-01-15",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2
+      }
+    ]
+  },
+  "PR0066836": {
+    "Id": "PR0066836",
+    "Name": "MEALS ON WHEELS",
+    "Address": "3295 WOODWARD AVE",
+    "City": "SANTA CLARA",
+    "Zip": "95054",
+    "Lat": 37.382451,
+    "Long": -121.944391,
+    "LastDate": "2016-03-07",
+    "LastResult": 1,
+    "LastViolations": 0,
+    "Inspections": [
+      {
+        "Date": "2016-03-07",
+        "Result": 1,
+        "Reason": 3
+      },
+      {
+        "Date": "2016-03-03",
+        "Result": 3,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "35. Equipment/utensils-approved; installed; clean; good repair; capacity (prep sinks, refrigerators)",
+            "Status": 3
+          },
+          {
+            "Description": "65. Equipment construction requirements (Mech. Air Refrig.)",
+            "Status": 3
+          }
+        ]
+      }
+    ]
+  },
+  "PR0068951": {
+    "Id": "PR0068951",
+    "Name": "Jojos Cafe",
+    "Address": "101 S B St",
+    "City": "San Mateo",
+    "Zip": "94401",
+    "Lat": 37.566912452000054,
+    "Long": -122.32389854799999,
+    "LastDate": "2014-05-30",
+    "LastResult": 1,
+    "LastViolations": 1,
+    "Inspections": [
+      {
+        "Date": "2014-05-30",
+        "Result": 0,
+        "Reason": 3
+      },
+      {
+        "Date": "2014-05-27",
+        "Result": 1,
+        "Score": 85,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "Hot and cold water available",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2013-01-29",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2
+      }
+    ]
+  },
+  "PR0070426": {
+    "Id": "PR0070426",
+    "Name": "NEW LEAF COMMUNITY MARKET",
+    "Address": "150 HWY 92 RD",
+    "City": "HALF MOON BAY",
+    "Zip": "94019",
+    "Lat": 37.48667507700003,
+    "Long": -122.39693626399998,
+    "LastDate": "2017-02-06",
+    "LastResult": 1,
+    "LastViolations": 1,
+    "Inspections": [
+      {
+        "Date": "2017-02-06",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "35. Equipment/utensils-approved; installed; clean; good repair; capacity (prep sinks, refrigerators)",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2016-02-23",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "14. Food contact surfaces: clean and sanitized",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "33. Nonfood contact surfaces clean",
+            "Status": 3
+          },
+          {
+            "Description": "35. Equipment/utensils-approved; installed; clean; good repair; capacity (prep sinks, refrigerators)",
+            "Status": 3
+          },
+          {
+            "Description": "45. Floors, walls and ceiling: built, maintained and clean",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2015-12-01",
+        "Result": 0,
+        "Reason": 5
+      },
+      {
+        "Date": "2014-12-08",
+        "Result": 1,
+        "Score": 85,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "Demonstration of knowledge; food mgr certificate",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Equipment/Utensils - approved; installed; clean; g",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Food contact surfaces: clean and sanitized",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Nonfood-contact surfaces clean",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Wiping cloths: properly used and stored",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2014-05-17",
+        "Result": 0,
+        "Reason": 2
+      },
+      {
+        "Date": "2014-04-02",
+        "Result": 0,
+        "Reason": 3
+      },
+      {
+        "Date": "2014-03-27",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "CAMPY FACILITY ASSESSMENT",
+        "Violations": [
+          {
+            "Description": "Adequate handwashing facilities supplied \u0026 accessi",
+            "Degree": 1,
+            "Status": 3
+          },
+          {
+            "Description": "Food contact surfaces: clean and sanitized",
+            "Degree": 1,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2013-12-19",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "Equipment/Utensils - approved; installed; clean; g",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Food storage; food storage containers identified",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Nonfood-contact surfaces clean",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2013-11-22",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "CONSULTATION"
+      },
+      {
+        "Date": "2013-11-06",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "CAMPY FACILITY ASSESSMENT"
+      },
+      {
+        "Date": "2013-05-18",
+        "Result": 0,
+        "Reason": 2
+      }
+    ]
+  },
+  "PR0071074": {
+    "Id": "PR0071074",
+    "Name": "INDIA FOOD MARKET",
+    "Address": "650 SAN BRUNO AVE E",
+    "City": "SAN BRUNO",
+    "Zip": "94066",
+    "Lat": 37.630881,
+    "Long": -122.40732,
+    "LastDate": "2017-12-06",
+    "LastResult": 1,
+    "LastViolations": 1,
+    "Inspections": [
+      {
+        "Date": "2017-12-06",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "35. Equipment/utensils-approved; installed; clean; good repair; capacity (prep sinks, refrigerators)",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2017-02-15",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "06. Adequate hand washing facilities:  supplied and accessible",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "45. Floors, walls and ceiling: built, maintained and clean",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2016-01-06",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "06. Adequate hand washing facilities:  supplied and accessible",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "47. Signs posted; last inspection report available",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "48. Permit available",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2015-09-18",
+        "Result": 0,
+        "Reason": 4
+      },
+      {
+        "Date": "2015-09-17",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "REPORT REVIEW"
+      },
+      {
+        "Date": "2014-05-13",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2
+      },
+      {
+        "Date": "2013-09-05",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "Demonstration of knowledge; food mgr certificate",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Equipment/Utensils - approved; installed; clean; g",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2013-01-09",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2
+      }
+    ]
+  },
+  "PR0072622": {
+    "Id": "PR0072622",
+    "Name": "TAI WU RESTAURANT",
+    "Address": "300 EL CAMINO REAL",
+    "City": "MILLBRAE",
+    "Zip": "94030",
+    "Lat": 37.601712,
+    "Long": -122.390893,
+    "LastDate": "2017-07-05",
+    "LastResult": 1,
+    "LastViolations": 2,
+    "Inspections": [
+      {
+        "Date": "2017-07-05",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "SURVEY/FIELD STUDY"
+      },
+      {
+        "Date": "2017-06-30",
+        "Result": 0,
+        "Reason": 4,
+        "Violations": [
+          {
+            "Description": "35. Equipment/utensils-approved; installed; clean; good repair; capacity (prep sinks, refrigerators)",
+            "Status": 3
+          },
+          {
+            "Description": "36. Equipment, utensils and linens: storage and use (CO2 tanks)",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2017-06-30",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "JOINT ACTIVITY"
+      },
+      {
+        "Date": "2016-12-20",
+        "Result": 1,
+        "Reason": 3,
+        "Violations": [
+          {
+            "Description": "14. Food contact surfaces: clean and sanitized",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "40. Wiping cloths; properly used and stored",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2016-12-15",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "JOINT ACTIVITY"
+      },
+      {
+        "Date": "2016-12-15",
+        "Result": 2,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "01a. Demonstration of knowledge",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "04. Proper eating, tasting, drinking or tobacco use",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "05. Hands clean and properly washed; proper glove use",
+            "Degree": 1,
+            "Status": 3
+          },
+          {
+            "Description": "06. Adequate hand washing facilities:  supplied and accessible",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "13. Food in good condition, safe and unadulterated",
+            "Degree": 1,
+            "Status": 3
+          },
+          {
+            "Description": "14. Food contact surfaces: clean and sanitized",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "21. Hot and cold water available",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "23. No insects, rodents, birds or animals present",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "26. Approved thawing methods in use",
+            "Status": 3
+          },
+          {
+            "Description": "30. Food storage; food storage containers identified",
+            "Status": 3
+          },
+          {
+            "Description": "35. Equipment/utensils-approved; installed; clean; good repair; capacity (prep sinks, refrigerators)",
+            "Status": 3
+          },
+          {
+            "Description": "36. Equipment, utensils and linens: storage and use (CO2 tanks)",
+            "Status": 3
+          },
+          {
+            "Description": "38. Adequate ventilation and lighting; designated areas, use",
+            "Status": 3
+          },
+          {
+            "Description": "40. Wiping cloths; properly used and stored",
+            "Status": 3
+          },
+          {
+            "Description": "41. Plumbing; fixtures, back flow devices, drainage",
+            "Status": 3
+          },
+          {
+            "Description": "45. Floors, walls and ceiling: built, maintained and clean",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2015-11-17",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "JOINT ACTIVITY"
+      },
+      {
+        "Date": "2015-11-17",
+        "Result": 1,
+        "Reason": 3,
+        "Violations": [
+          {
+            "Description": "04. Proper eating, tasting, drinking or tobacco use",
+            "Degree": 2,
+            "Status": 2
+          },
+          {
+            "Description": "36. Equipment, utensils and linens: storage and use (CO2 tanks)",
+            "Degree": 2,
+            "Status": 2
+          }
+        ]
+      },
+      {
+        "Date": "2015-11-12",
+        "Result": 2,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "01a. Demonstration of knowledge",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "01b. Food safety certification and food handler cards: valid, available for review",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "04. Proper eating, tasting, drinking or tobacco use",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "05. Hands clean and properly washed; proper glove use",
+            "Degree": 1,
+            "Status": 3
+          },
+          {
+            "Description": "06. Adequate hand washing facilities:  supplied and accessible",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "07. Proper hot and cold holding temperatures",
+            "Degree": 1,
+            "Status": 3
+          },
+          {
+            "Description": "13. Food in good condition, safe and unadulterated",
+            "Degree": 1,
+            "Status": 3
+          },
+          {
+            "Description": "14. Food contact surfaces: clean and sanitized",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "21. Hot and cold water available",
+            "Degree": 1,
+            "Status": 3
+          },
+          {
+            "Description": "33. Nonfood contact surfaces clean",
+            "Status": 3
+          },
+          {
+            "Description": "35. Equipment/utensils-approved; installed; clean; good repair; capacity (prep sinks, refrigerators)",
+            "Status": 3
+          },
+          {
+            "Description": "36. Equipment, utensils and linens: storage and use (CO2 tanks)",
+            "Status": 3
+          },
+          {
+            "Description": "41. Plumbing; fixtures, back flow devices, drainage",
+            "Status": 3
+          },
+          {
+            "Description": "42. Garbage/refuse properly disposed; facilities maintained",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2015-11-12",
+        "Result": 2,
+        "Reason": 0,
+        "ReasonOther": "IN-SERVICE TRAINING-TRAINER"
+      },
+      {
+        "Date": "2014-04-30",
+        "Result": 0,
+        "Reason": 3
+      },
+      {
+        "Date": "2014-04-29",
+        "Result": 0,
+        "Reason": 3,
+        "Violations": [
+          {
+            "Description": "Food contact surfaces: clean and sanitized",
+            "Degree": 3,
+            "Status": 2
+          },
+          {
+            "Description": "Plumbing; proper backflow devices",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2014-04-29",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "JOINT ACTIVITY"
+      },
+      {
+        "Date": "2014-04-22",
+        "Result": 0,
+        "Reason": 5,
+        "Violations": [
+          {
+            "Description": "Adequate handwashing facilities supplied \u0026 accessi",
+            "Degree": 2,
+            "Status": 2
+          },
+          {
+            "Description": "Demonstration of knowledge; food mgr certificate",
+            "Degree": 3,
+            "Status": 2
+          },
+          {
+            "Description": "Equipment/Utensils - approved; installed; clean; g",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Food in good condition, safe and unadulterated",
+            "Degree": 3,
+            "Status": 2
+          },
+          {
+            "Description": "Food storage; food storage containers identified",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Plumbing; proper backflow devices",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Sewage and wastewater properly disposed",
+            "Degree": 2,
+            "Status": 2
+          }
+        ]
+      },
+      {
+        "Date": "2014-04-08",
+        "Result": 0,
+        "Reason": 3,
+        "Violations": [
+          {
+            "Description": "Food storage; food storage containers identified",
+            "Degree": 2,
+            "Status": 2
+          }
+        ]
+      },
+      {
+        "Date": "2014-04-02",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "FIELD SUPERVISION"
+      },
+      {
+        "Date": "2014-04-02",
+        "Result": 1,
+        "Score": 70,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "Adequate handwashing facilities supplied \u0026 accessi",
+            "Degree": 3,
+            "Status": 3
+          },
+          {
+            "Description": "Consumer advisory provided for raw or undercooked",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Food contact surfaces: clean and sanitized",
+            "Degree": 3,
+            "Status": 2
+          },
+          {
+            "Description": "Food storage; food storage containers identified",
+            "Degree": 2,
+            "Status": 2
+          },
+          {
+            "Description": "Plumbing; proper backflow devices",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Proper eating, tasting, drinking or tobacco use",
+            "Degree": 3,
+            "Status": 2
+          }
+        ]
+      }
+    ]
+  },
+  "PR0073270": {
+    "Id": "PR0073270",
+    "Name": "PINK POSY",
+    "Address": "6 DOCKSIDE CR",
+    "City": "REDWOOD CITY",
+    "Zip": "94065",
+    "Lat": 37.53290861500005,
+    "Long": -122.24152998699998,
+    "LastDate": "2015-03-31",
+    "LastResult": 0,
+    "LastViolations": 0,
+    "Inspections": [
+      {
+        "Date": "2015-03-31",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "REPORT REVIEW"
+      },
+      {
+        "Date": "2014-01-27",
+        "Result": 0,
+        "Reason": 2
+      },
+      {
+        "Date": "2014-01-10",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "OFFICE ACTIVITY"
+      },
+      {
+        "Date": "2013-02-12",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "REPORT WRITING"
+      },
+      {
+        "Date": "2013-02-08",
+        "Result": 0,
+        "Reason": 2
+      },
+      {
+        "Date": "2013-02-08",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "IN-SERVICE TRAINING-TRAINEE"
+      }
+    ]
+  },
+  "PR0073351": {
+    "Id": "PR0073351",
+    "Name": "TUNITAS CREEK KITCHEN",
+    "Address": "1043 TUNITAS CREEK RD",
+    "City": "HALF MOON BAY",
+    "Zip": "94019",
+    "Lat": 37.366875,
+    "Long": -122.386546,
+    "LastDate": "2016-05-13",
+    "LastResult": 1,
+    "LastViolations": 0,
+    "Inspections": [
+      {
+        "Date": "2016-05-13",
+        "Result": 1,
+        "Reason": 2
+      },
+      {
+        "Date": "2015-06-19",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "CONSULTATION"
+      },
+      {
+        "Date": "2015-04-08",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "REPORT REVIEW"
+      },
+      {
+        "Date": "2013-05-08",
+        "Result": 0,
+        "Reason": 2
+      }
+    ]
+  },
+  "PR0073388": {
+    "Id": "PR0073388",
+    "Name": "ALIANCA INT",
+    "Address": "197 87TH ST",
+    "City": "DALY CITY",
+    "Zip": "94015",
+    "Lat": 37.693249,
+    "Long": -122.472217,
+    "LastDate": "2017-01-19",
+    "LastResult": 1,
+    "LastViolations": 0,
+    "Inspections": [
+      {
+        "Date": "2017-01-19",
+        "Result": 1,
+        "Reason": 2
+      },
+      {
+        "Date": "2014-08-04",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2
+      },
+      {
+        "Date": "2014-01-07",
+        "Result": 0,
+        "Reason": 2
+      }
+    ]
+  },
+  "PR0074080": {
+    "Id": "PR0074080",
+    "Name": "Boy Scout Troop 44 - San Mateo",
+    "Address": "515 28Th Ave",
+    "City": "San Mateo",
+    "Zip": "94403",
+    "Lat": 37.53765486400005,
+    "Long": -122.31257853099999,
+    "LastDate": "2014-06-07",
+    "LastResult": 0,
+    "LastViolations": 0,
+    "Inspections": [
+      {
+        "Date": "2014-06-07",
+        "Result": 0,
+        "Reason": 2
+      },
+      {
+        "Date": "2013-06-01",
+        "Result": 0,
+        "Reason": 2
+      }
+    ]
+  },
+  "PR0074774": {
+    "Id": "PR0074774",
+    "Name": "Blue Belle Bakery",
+    "Address": "1812 Santa Cruz Ave",
+    "City": "Menlo Park",
+    "Zip": "94025",
+    "Lat": 37.43641999300007,
+    "Long": -122.19724433999994,
+    "LastDate": "2013-09-10",
+    "LastResult": 0,
+    "LastViolations": 0,
+    "Inspections": [
+      {
+        "Date": "2013-09-10",
+        "Result": 0,
+        "Reason": 2
+      }
+    ]
+  },
+  "PR0074936": {
+    "Id": "PR0074936",
+    "Name": "COO MAX",
+    "Address": "1577 EL CAMINO REAL",
+    "City": "MILLBRAE",
+    "Zip": "94030",
+    "Lat": 37.612049,
+    "Long": -122.40327,
+    "LastDate": "2016-02-09",
+    "LastResult": 1,
+    "LastViolations": 2,
+    "Inspections": [
+      {
+        "Date": "2016-02-09",
+        "Result": 0,
+        "Reason": 5
+      },
+      {
+        "Date": "2014-10-31",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "Plumbing; proper backflow devices",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Toxic substances properly identified, stored, used",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2014-04-25",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2
+      },
+      {
+        "Date": "2013-09-26",
+        "Result": 1,
+        "Score": 70,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "Demonstration of knowledge; food mgr certificate",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Equipment/Utensils - approved; installed; clean; g",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "Food contact surfaces: clean and sanitized",
+            "Degree": 3,
+            "Status": 2
+          },
+          {
+            "Description": "Food storage; food storage containers identified",
+            "Degree": 2,
+            "Status": 2
+          }
+        ]
+      }
+    ]
+  },
+  "PR0075052": {
+    "Id": "PR0075052",
+    "Name": "OCHOAS FRESH FRUITS",
+    "Address": "604 5TH AVE",
+    "City": "REDWOOD CITY",
+    "Zip": "94063",
+    "Lat": 37.476668,
+    "Long": -122.201706,
+    "LastDate": "2017-02-22",
+    "LastResult": 1,
+    "LastViolations": 0,
+    "Inspections": [
+      {
+        "Date": "2017-02-22",
+        "Result": 1,
+        "Reason": 2
+      },
+      {
+        "Date": "2016-02-29",
+        "Result": 1,
+        "Reason": 2
+      },
+      {
+        "Date": "2016-02-24",
+        "Result": 1,
+        "Reason": 2
+      },
+      {
+        "Date": "2014-08-27",
+        "Result": 0,
+        "Reason": 5
+      },
+      {
+        "Date": "2014-03-05",
+        "Result": 0,
+        "Reason": 2
+      },
+      {
+        "Date": "2013-09-25",
+        "Result": 0,
+        "Reason": 2
+      },
+      {
+        "Date": "2013-04-02",
+        "Result": 0,
+        "Reason": 2
+      }
+    ]
+  },
+  "PR0075827": {
+    "Id": "PR0075827",
+    "Name": "CAFE BLISS",
+    "Address": "2039 RALSTON AVE",
+    "City": "BELMONT",
+    "Zip": "94002",
+    "Lat": 37.512361,
+    "Long": -122.293327,
+    "LastDate": "2016-09-06",
+    "LastResult": 1,
+    "LastViolations": 0,
+    "Inspections": [
+      {
+        "Date": "2016-09-06",
+        "Result": 1,
+        "Reason": 3
+      },
+      {
+        "Date": "2016-08-30",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "01b. Food safety certification and food handler cards: valid, available for review",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "05. Hands clean and properly washed; proper glove use",
+            "Degree": 1,
+            "Status": 3
+          },
+          {
+            "Description": "08. Time as a public health control; procedures \u0026 records",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "27. Food separated and protected",
+            "Status": 3
+          },
+          {
+            "Description": "29. Toxic substances properly identified, stored and used",
+            "Status": 3
+          },
+          {
+            "Description": "34. Ware wash facilities: installed, maintained, used; test strips",
+            "Status": 3
+          },
+          {
+            "Description": "35. Equipment/utensils-approved; installed; clean; good repair; capacity (prep sinks, refrigerators)",
+            "Status": 3
+          },
+          {
+            "Description": "36. Equipment, utensils and linens: storage and use (CO2 tanks)",
+            "Status": 3
+          },
+          {
+            "Description": "40. Wiping cloths; properly used and stored",
+            "Status": 3
+          },
+          {
+            "Description": "44. Premises; personal/cleaning items; vermin proofing",
+            "Status": 3
+          },
+          {
+            "Description": "45. Floors, walls and ceiling: built, maintained and clean",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2015-10-22",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "EDUCATIONAL INSPECTION"
+      },
+      {
+        "Date": "2015-10-22",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "45. Floors, walls and ceiling: built, maintained and clean",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2014-03-25",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 5
+      },
+      {
+        "Date": "2014-03-14",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "CAMPY INTERVIEW"
+      },
+      {
+        "Date": "2014-03-07",
+        "Result": 0,
+        "Reason": 5
+      },
+      {
+        "Date": "2014-02-14",
+        "Result": 0,
+        "Reason": 5
+      },
+      {
+        "Date": "2014-02-14",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "REPORT WRITING"
+      },
+      {
+        "Date": "2014-02-12",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "PERMIT ISSUED/FINAL INSPECTION"
+      },
+      {
+        "Date": "2014-02-12",
+        "Result": 1,
+        "Score": 85,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "Adequate handwashing facilities supplied \u0026 accessi",
+            "Degree": 3,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2014-02-06",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "REPORT WRITING"
+      },
+      {
+        "Date": "2014-02-05",
+        "Result": 0,
+        "Reason": 5
+      },
+      {
+        "Date": "2014-02-05",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "SURVEY/FIELD STUDY"
+      },
+      {
+        "Date": "2014-01-16",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "CONSULTATION"
+      },
+      {
+        "Date": "2014-01-08",
+        "Result": 0,
+        "Reason": 4
+      },
+      {
+        "Date": "2013-10-22",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "CAMPY FACILITY ASSESSMENT"
+      },
+      {
+        "Date": "2013-03-12",
+        "Result": 0,
+        "Reason": 4
+      }
+    ]
+  },
+  "PR0075908": {
+    "Id": "PR0075908",
+    "Name": "SALUD ES VIDA",
+    "Address": "411 A LATHROP ST",
+    "City": "REDWOOD CITY",
+    "Zip": "94063",
+    "Lat": 37.47881572700004,
+    "Long": -122.22449447399998,
+    "LastDate": "2015-04-29",
+    "LastResult": 1,
+    "LastViolations": 0,
+    "Inspections": [
+      {
+        "Date": "2015-04-29",
+        "Result": 0,
+        "Reason": 2
+      },
+      {
+        "Date": "2015-04-29",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "OUT OF BUSINESS"
+      },
+      {
+        "Date": "2014-05-06",
+        "Result": 1,
+        "Score": 100,
+        "Reason": 2
+      },
+      {
+        "Date": "2014-04-07",
+        "Result": 0,
+        "Reason": 3
+      },
+      {
+        "Date": "2014-04-01",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "CONSULTATION"
+      },
+      {
+        "Date": "2014-03-31",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "NO ACTION"
+      }
+    ]
+  },
+  "PR0079067": {
+    "Id": "PR0079067",
+    "Name": "Pacificans Care",
+    "Address": "Po Box 875",
+    "City": "Pacifica",
+    "Zip": "94044",
+    "Lat": 37.62145798000006,
+    "Long": -122.48581922199998,
+    "LastDate": "2014-12-11",
+    "LastResult": 0,
+    "LastViolations": 0,
+    "Inspections": [
+      {
+        "Date": "2014-12-11",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "REPORT REVIEW"
+      },
+      {
+        "Date": "2014-12-07",
+        "Result": 0,
+        "Reason": 2
+      }
+    ]
+  },
+  "PR0079148": {
+    "Id": "PR0079148",
+    "Name": "OK PHO VIETNAMESE CUISINE",
+    "Address": "11 B SAN PEDRO RD",
+    "City": "COLMA",
+    "Zip": "94014",
+    "Lat": 37.68887,
+    "Long": -122.466975,
+    "LastDate": "2016-11-02",
+    "LastResult": 1,
+    "LastViolations": 5,
+    "Inspections": [
+      {
+        "Date": "2016-11-02",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "01b. Food safety certification and food handler cards: valid, available for review",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "14. Food contact surfaces: clean and sanitized",
+            "Degree": 1,
+            "Status": 3
+          },
+          {
+            "Description": "29. Toxic substances properly identified, stored and used",
+            "Status": 3
+          },
+          {
+            "Description": "33. Nonfood contact surfaces clean",
+            "Status": 3
+          },
+          {
+            "Description": "35. Equipment/utensils-approved; installed; clean; good repair; capacity (prep sinks, refrigerators)",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2016-04-27",
+        "Result": 1,
+        "Reason": 3
+      },
+      {
+        "Date": "2015-09-14",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "EDUCATIONAL INSPECTION"
+      },
+      {
+        "Date": "2015-09-14",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "06. Adequate hand washing facilities:  supplied and accessible",
+            "Degree": 1,
+            "Status": 3
+          },
+          {
+            "Description": "14. Food contact surfaces: clean and sanitized",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "29. Toxic substances properly identified, stored and used",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "35. Equipment/utensils-approved; installed; clean; good repair; capacity (prep sinks, refrigerators)",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2015-04-27",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "\"23. No insects rodents birds or animals present\"",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "\"35. Equipment/utensils-approved; installed; clean; good repair; capacity (prep sinks refrigerators)\"",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "06. Adequate hand washing facilities:  supplied and accessible",
+            "Degree": 1,
+            "Status": 3
+          },
+          {
+            "Description": "27. Food separated and protected",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "33. Nonfood contact surfaces clean",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "44. Premises; personal/cleaning items; vermin proofing",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2015-01-07",
+        "Result": 1,
+        "Score": 85,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "01b. Food safety certification and food handler cards: valid, available for review",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "27. Food separated and protected",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "33. Nonfood contact surfaces clean",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      }
+    ]
+  },
+  "PR0079481": {
+    "Id": "PR0079481",
+    "Name": "TAQUERIA MI DURANGO",
+    "Address": "287 EL CAMINO REAL",
+    "City": "SAN BRUNO",
+    "Zip": "94066",
+    "Lat": 37.619783,
+    "Long": -122.410462,
+    "LastDate": "2017-04-26",
+    "LastResult": 1,
+    "LastViolations": 4,
+    "Inspections": [
+      {
+        "Date": "2017-04-26",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "06. Adequate hand washing facilities:  supplied and accessible",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "26. Approved thawing methods in use",
+            "Status": 3
+          },
+          {
+            "Description": "35. Equipment/utensils-approved; installed; clean; good repair; capacity (prep sinks, refrigerators)",
+            "Status": 3
+          },
+          {
+            "Description": "41. Plumbing; fixtures, back flow devices, drainage",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2015-09-09",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "06. Adequate hand washing facilities:  supplied and accessible",
+            "Degree": 2,
+            "Status": 2
+          },
+          {
+            "Description": "14. Food contact surfaces: clean and sanitized",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "27. Food separated and protected",
+            "Degree": 2,
+            "Status": 2
+          },
+          {
+            "Description": "35. Equipment/utensils-approved; installed; clean; good repair; capacity (prep sinks, refrigerators)",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "36. Equipment, utensils and linens: storage and use (CO2 tanks)",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "44. Premises; personal/cleaning items; vermin proofing",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      }
+    ]
+  },
+  "PR0079599": {
+    "Id": "PR0079599",
+    "Name": "YOUTUBE MK 2",
+    "Address": "900 CHERRY AVE",
+    "City": "SAN BRUNO",
+    "Zip": "94066",
+    "Lat": 37.627991,
+    "Long": -122.425475,
+    "LastDate": "2017-03-02",
+    "LastResult": 1,
+    "LastViolations": 0,
+    "Inspections": [
+      {
+        "Date": "2017-03-02",
+        "Result": 1,
+        "Reason": 2
+      },
+      {
+        "Date": "2015-11-05",
+        "Result": 1,
+        "Reason": 2
+      }
+    ]
+  },
+  "PR0080065": {
+    "Id": "PR0080065",
+    "Name": "KOME SUSHI BURRITO TRUCK",
+    "Address": "107 S LINDEN AVE",
+    "City": "SOUTH SAN FRANCISCO",
+    "Zip": "94080",
+    "Lat": 37.646324,
+    "Long": -122.413195,
+    "LastDate": "2017-05-15",
+    "LastResult": 1,
+    "LastViolations": 1,
+    "Inspections": [
+      {
+        "Date": "2017-05-15",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "REPORT REVIEW"
+      },
+      {
+        "Date": "2016-02-18",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "18. Compliance with variance, specialized processes \u0026 HACCP Plan",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2015-05-14",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "REPORT REVIEW"
+      }
+    ]
+  },
+  "PR0080597": {
+    "Id": "PR0080597",
+    "Name": "FRESH PASTRIES BAKERY",
+    "Address": "1001 HOWARD AVE",
+    "City": "SAN MATEO",
+    "Zip": "94401",
+    "Lat": 37.58572460400006,
+    "Long": -122.33358693299999,
+    "LastDate": "2015-05-28",
+    "LastResult": 0,
+    "LastViolations": 0,
+    "Inspections": [
+      {
+        "Date": "2015-05-28",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "REPORT REVIEW"
+      }
+    ]
+  },
+  "PR0081488": {
+    "Id": "PR0081488",
+    "Name": "PROPER FOOD COMMISSARY",
+    "Address": "150 S LINDEN AVE STE 101",
+    "City": "SOUTH SAN FRANCISCO",
+    "Zip": "94010",
+    "Lat": 37.64357,
+    "Long": -122.414162,
+    "LastDate": "2017-05-16",
+    "LastResult": 1,
+    "LastViolations": 2,
+    "Inspections": [
+      {
+        "Date": "2017-05-16",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "01b. Food safety certification and food handler cards: valid, available for review",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "C7 Polystyrene",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2016-03-03",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "01b. Food safety certification and food handler cards: valid, available for review",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "14. Food contact surfaces: clean and sanitized",
+            "Status": 3
+          },
+          {
+            "Description": "34. Ware wash facilities: installed, maintained, used; test strips",
+            "Status": 3
+          }
+        ]
+      }
+    ]
+  },
+  "PR0081569": {
+    "Id": "PR0081569",
+    "Name": "TOP VALUE DOLLAR PLUS",
+    "Address": "116 E 25TH AVE",
+    "City": "SAN MATEO",
+    "Zip": "94403",
+    "Lat": 37.545425,
+    "Long": -122.304474,
+    "LastDate": "2017-09-27",
+    "LastResult": 1,
+    "LastViolations": 0,
+    "Inspections": [
+      {
+        "Date": "2017-09-27",
+        "Result": 1,
+        "Reason": 2
+      },
+      {
+        "Date": "2017-03-07",
+        "Result": 1,
+        "Reason": 2
+      }
+    ]
+  },
+  "PR0082423": {
+    "Id": "PR0082423",
+    "Name": "SARAHS TAQUERIA GRILL, LLC -  SARAHS LATIN TASTE",
+    "Address": "3295 WOODWARD AVE",
+    "City": "SANTA CLARA",
+    "Zip": "95054",
+    "Lat": 37.382393,
+    "Long": -121.944355,
+    "LastDate": "2017-12-12",
+    "LastResult": 0,
+    "LastViolations": 0,
+    "Inspections": [
+      {
+        "Date": "2017-12-12",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "CONSULTATION"
+      }
+    ]
+  },
+  "PR0082793": {
+    "Id": "PR0082793",
+    "Name": "MIIT ZONE",
+    "Address": "204 A 2ND AVE",
+    "City": "SAN MATEO",
+    "Zip": "94401",
+    "Lat": 37.565941,
+    "Long": -122.323734,
+    "LastDate": "2017-02-17",
+    "LastResult": 1,
+    "LastViolations": 3,
+    "Inspections": [
+      {
+        "Date": "2017-02-17",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "REPORT WRITING"
+      },
+      {
+        "Date": "2016-06-14",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "01b. Food safety certification and food handler cards: valid, available for review",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "06. Adequate hand washing facilities:  supplied and accessible",
+            "Degree": 1,
+            "Status": 3
+          },
+          {
+            "Description": "21. Hot and cold water available",
+            "Degree": 2,
+            "Status": 3
+          }
+        ]
+      }
+    ]
+  },
+  "PR0083846": {
+    "Id": "PR0083846",
+    "Name": "PHO ELEMENT",
+    "Address": "2216 S EL CAMINO REAL",
+    "City": "SAN MATEO",
+    "Zip": "94403",
+    "Lat": 37.546245,
+    "Long": -122.307674,
+    "LastDate": "2017-04-24",
+    "LastResult": 1,
+    "LastViolations": 8,
+    "Inspections": [
+      {
+        "Date": "2017-04-24",
+        "Result": 0,
+        "Reason": 0,
+        "ReasonOther": "REPORT REVIEW"
+      },
+      {
+        "Date": "2017-03-13",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "27. Food separated and protected",
+            "Status": 3
+          },
+          {
+            "Description": "30. Food storage; food storage containers identified",
+            "Status": 3
+          },
+          {
+            "Description": "33. Nonfood contact surfaces clean",
+            "Status": 3
+          },
+          {
+            "Description": "35. Equipment/utensils-approved; installed; clean; good repair; capacity (prep sinks, refrigerators)",
+            "Status": 3
+          },
+          {
+            "Description": "36. Equipment, utensils and linens: storage and use (CO2 tanks)",
+            "Status": 3
+          },
+          {
+            "Description": "39. Thermometers provided and accurate",
+            "Status": 3
+          },
+          {
+            "Description": "44. Premises; personal/cleaning items; vermin proofing",
+            "Status": 3
+          },
+          {
+            "Description": "48. Permit available",
+            "Status": 3
+          }
+        ]
+      }
+    ]
+  },
+  "PR0084494": {
+    "Id": "PR0084494",
+    "Name": "YUM CHA PALACE",
+    "Address": "1039 EL CAMINO REAL",
+    "City": "MENLO PARK",
+    "Zip": "94025",
+    "Lat": 37.453197,
+    "Long": -122.182331,
+    "LastDate": "2017-11-07",
+    "LastResult": 1,
+    "LastViolations": 2,
+    "Inspections": [
+      {
+        "Date": "2017-11-07",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "38. Adequate ventilation and lighting; designated areas, use",
+            "Status": 3
+          },
+          {
+            "Description": "45. Floors, walls and ceiling: built, maintained and clean",
+            "Status": 3
+          }
+        ]
+      },
+      {
+        "Date": "2017-05-18",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "05. Hands clean and properly washed; proper glove use",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "30. Food storage; food storage containers identified",
+            "Status": 3
+          },
+          {
+            "Description": "38. Adequate ventilation and lighting; designated areas, use",
+            "Status": 3
+          }
+        ]
+      }
+    ]
+  },
+  "PR0084818": {
+    "Id": "PR0084818",
+    "Name": "TRUE FRUITS LLC",
+    "Address": "888 WILLOW RD",
+    "City": "MENLO PARK",
+    "Zip": "94025",
+    "Lat": 37.46586,
+    "Long": -122.156964,
+    "LastDate": "2017-05-18",
+    "LastResult": 1,
+    "LastViolations": 2,
+    "Inspections": [
+      {
+        "Date": "2017-05-18",
+        "Result": 1,
+        "Reason": 2,
+        "Violations": [
+          {
+            "Description": "01b. Food safety certification and food handler cards: valid, available for review",
+            "Degree": 2,
+            "Status": 3
+          },
+          {
+            "Description": "34. Ware wash facilities: installed, maintained, used; test strips",
+            "Status": 3
+          }
+        ]
+      }
+    ]
+  }
+}
+)
